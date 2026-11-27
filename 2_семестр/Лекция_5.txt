@@ -1,0 +1,33 @@
+ТЕМА: МАКРОСЫ
+
+    #define MAIN int main ()
+    #define ААА return 0;
+    #define MAX (x, y) (x > y ? x : y) // Без этих скобок + 15 просто прибавится к y
+
+    
+    MAIN 
+    {
+        int x = 5;
+        int y = 2;
+        int z = MAX (x,y) + 15;
+        ААА
+    }
+
+Макросы: директивы, макро-константы, макро-функции
+
+        bool function (int x)
+        {
+            return (x >= 4);
+        }
+        int porog = 10;
+Задача: count_if (vect.begin(), vect.end(), function);
+        count_if (vect.begin(), vect.end(), [porog](int x)
+            {            
+                return (x >= porog);
+            });
+
+Сортировка: sort(vect.begin(), vect.end(), [](int x, int y)
+{
+    return abs(x) < abs (y); 
+});
+            }); // Лямбда функция (пишется и вставляются значения на лету) и она всегда возващает и возвращает только булево значение
